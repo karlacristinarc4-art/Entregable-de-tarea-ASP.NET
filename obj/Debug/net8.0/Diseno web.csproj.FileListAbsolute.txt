@@ -1,0 +1,66 @@
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\appsettings.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\Diseno web.staticwebassets.runtime.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\Diseno web.staticwebassets.endpoints.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\Diseno web.exe
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\Diseno web.deps.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\Diseno web.runtimeconfig.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\Diseno web.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\bin\Debug\net8.0\Diseno web.pdb
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.AssemblyInfoInputs.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.AssemblyInfo.cs
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.csproj.CoreCompileInputs.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.RazorAssemblyInfo.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.RazorAssemblyInfo.cs
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\scopedcss\bundle\Diseno web.styles.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\scopedcss\projectbundle\Diseno web.bundle.scp.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\refint\Diseno web.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.pdb
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\Diseno web.genruntimeconfig.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\obj\Debug\net8.0\ref\Diseno web.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\appsettings.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\Diseno web.staticwebassets.endpoints.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\Diseno web.staticwebassets.runtime.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\Diseno web.exe
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\Diseno web.deps.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\Diseno web.runtimeconfig.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\Diseno web.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\bin\Debug\net8.0\Diseno web.pdb
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.AssemblyInfoInputs.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.AssemblyInfo.cs
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.csproj.CoreCompileInputs.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.RazorAssemblyInfo.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.RazorAssemblyInfo.cs
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\scopedcss\bundle\Diseno web.styles.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\scopedcss\projectbundle\Diseno web.bundle.scp.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\refint\Diseno web.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.pdb
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\Diseno web.genruntimeconfig.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Diseno web\Entregable ASP.NET\obj\Debug\net8.0\ref\Diseno web.dll

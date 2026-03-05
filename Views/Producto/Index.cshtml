@@ -1,0 +1,24 @@
+﻿@model List<Diseno_web.Models.Producto>
+
+<h2>Lista de Productos</h2>
+
+<a asp-action="Crear">Crear nuevo producto</a>
+
+<table border="1">
+    <tr>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Acciones</th>
+    </tr>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Nombre</td>
+        <td>@item.Precio</td>
+        <td>
+            <a asp-action="Detalle" asp-route-id="@item.Id">Ver detalle</a>
+        </td>
+    </tr>
+}
+</table>
